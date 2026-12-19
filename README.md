@@ -59,6 +59,6 @@ Python (charts and contrast calculation), VS Code, GitHub
 - One strong main colour makes an app easy to recognise.
 
 ## Author
-Your Name Here
+K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
