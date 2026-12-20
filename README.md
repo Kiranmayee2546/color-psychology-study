@@ -62,4 +62,7 @@ Python (charts and contrast calculation), VS Code, GitHub
 K.Kiranmayee
 B.Tech CSE, 3rd Year
 UI/UX Design Internship
-Intern ID-CIS1303
+Intern ID - CIS1303
+No.of weeks - 4 weeks (14 Dec 2026 to 11 Jan 2027)
+Project name - Color psychology Study 
+Project scope - Study how six popular apps (PhonePe, Instagram, WhatsApp, Snapchat, YouTube and Spotify) use colour to create feelings. The scope covers brand colour palettes, linked emotions, text contrast calculations, a button colour comparison, a poster, a presentation and a final report.
